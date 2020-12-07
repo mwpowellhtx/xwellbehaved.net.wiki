@@ -1,0 +1,3 @@
+Thus far, test runner failure culprits include:
+
+* [`System.Diagnostics.Debugger.Break`](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debugger.break): most _xUnit.net_ test runners fail when this statement is encountered. Failure is confirmed to occur when using [`xunit.runner.console`](https://nuget.org/packages/xunit.runner.console) and [TestDriven.Net](https://testdriven.net). The [ReSharper](https://jetbrains.com/resharper) unit test runner seems to be immune.
