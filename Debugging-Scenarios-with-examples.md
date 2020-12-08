@@ -31,9 +31,6 @@ Results in this output:
 ![xUnit.net console examples output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/234ebb9d-df57-4935-a3ce-6ee193ba018b.png)
 
 There are few things to note here:
-
 * Each parameter which does not have a corresponding example value, based purely on number of values/parameters, continues to have its default value passed; `null` for reference types and zero values for value types.
-
 * You are not limited to using only the `[Example]` attribute for providing values. Any attribute which derives from the _xUnit.net_ `DataAttribute` will also work, including xUnit.net's own `[ClassData]` and `[MemberData]`.
-
 * Each `[Example]` decoration effectively generates a new scenario.
