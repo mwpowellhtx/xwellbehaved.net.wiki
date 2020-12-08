@@ -5,7 +5,7 @@
 * [[Assertions]]
 * [[Step names]]
 * [[Scenarios with examples]]
-* [[Backgrounds]]
+* [[Background|Backgrounds]] and [[TearDown|TearDowns]] methods
 * [[Async steps]]
 * [[Object disposal]]
 * [[Rollback]]
