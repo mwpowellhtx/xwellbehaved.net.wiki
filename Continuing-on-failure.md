@@ -17,6 +17,7 @@ public void Addition(int x, int y, Calculator calculator, int answer)
     "Then the calculator temperature should remain below 100 degrees"
         .x(() => calculator.AssertTrue(x => x.Temperature < 100))
         .OnFailure(RemainingSteps.Run);
+        //         ^^^^^^^^^^^^^^^^^^
 
     "And the answer is 3".x(() => answer.AssertEqual(3));
 }
