@@ -22,7 +22,7 @@ public void Addition(int x, int y, int expectedAnswer, Calculator calculator, in
 
 Results in this output:
 
-![xUnit.net console examples output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/xwellbehaved.xunit.console.html.examples.png)
+![xUnit.net console examples output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/234ebb9d-df57-4935-a3ce-6ee193ba018b.png)
 
 There are few things to note here:
 
