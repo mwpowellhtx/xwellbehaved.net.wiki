@@ -115,7 +115,7 @@ void OnAnotherLaunchingPoint() { ... }
 
 Accessing code apart from these entry points is dangerous and you will probably sustain access violations or similar rude behavior from the run time environment upon execution.
 
-**Side note**: This guidance is especially accurate when accessing _xUnit.net_ furnished resources such as [`ITestOutputHelper`](https://xunit.github.io/docs/capturing-output.html#output-in-tests). It is critical that you do so within the context of the _xWellBehaved.net_ entry points.
+**Side note**: This guidance is especially accurate when accessing _xUnit.net_ furnished resources such as [`ITestOutputHelper`](https://xunit.net/docs/capturing-output#output-in-tests). It is critical that you do so within the context of the _xWellBehaved.net_ entry points.
 
 We are [open to receiving feedback](https://github.com/mwpowellhtx/xwellbehaved.net/issues) that enhances the overall end user experience using our framework, of course. Feel free to also stop by and [offer us a handshake on Gitter](https://gitter.im/xwellbehaved/xwellbehaved.net).
 
