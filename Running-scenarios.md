@@ -18,7 +18,7 @@ As soon as one step fails, all remaining steps in the scenario are not executed 
 
 If the example shown in [[Quickstart]] is executed using xunit.console.exe, the HTML output is as follows:
 
-![xUnit.net console output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/xwellbehaved.xunit.console.html.png)
+![xUnit.net console output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/cd5262f9-9a99-4639-a11a-79b6b79278ba.png)
 
 Depending on how your test runner works, you may have an equivalent output in a GUI or in the _Visual Studio_ console.
 
@@ -28,7 +28,7 @@ The name of each test command consists of the containing type name, scenario nam
 
 If a step fails, you will see a message identifying that step and all subsequent steps will be skipped.
 
-![xUnit.net console output failure](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/xwellbehaved.xunit.console.html.fail.png)
+![xUnit.net console output failure](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/c61fdde0-7e36-46df-ac1f-273c0d8d1754;2.png)
 
 ### Ordering number
 
