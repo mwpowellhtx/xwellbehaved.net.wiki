@@ -4,19 +4,21 @@ This is equivalent to _[Cucumber Scenario Outlines](https://github.com/cucumber/
 
 ```CSharp
 [Scenario
- , Example(1, 2, 3)
- , Example(2, 3, 5)]
-public void Addition(int x, int y, int expectedAnswer, Calculator calculator, int answer)
+    , Example(1, 2, 3)
+    , Example(2, 3, 5)]
+public void Addition(int x, int y, int expected, int actual, Calculator calculator)
 {
-    $"Given the number {x}".x(() => { });
+    $"Given a number {x}".x(() => { });
 
-    $"And the number {y}".x(() => { });
+    $"Given a number {y}".x(() => { });
 
-    "And a calculator".x(() => calculator = new Calculator());
+    $"Given an expected result {expected}".x(() => { });
 
-    "When I add the numbers together".x(() => answer = calculator.Add(x, y));
+    "And given calculator".x(() => calculator = new Calculator());
 
-    $"Then the answer is {answer}".x(() => Assert.Equal(expectedAnswer, answer));
+    "When x plus y".x(() => actual = calculator.AssertNotNull().Add(x, y));
+
+    "Then actual equal to expected".x(() => actual.AssertEqual(expected));
 }
 ```
 
