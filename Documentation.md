@@ -13,5 +13,5 @@
 * [[Step metadata]]
 * [[Continuing on failure]]
 * [[Step filters]]
-* [[Changes in version xBehave.net 2.0]]
+* [[Changes in xBehave.net version 2.0]]
 * [[Changes since deriving from XBehave.net]]
