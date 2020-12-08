@@ -4,7 +4,7 @@
 * [[Debugging scenarios]]
 * [[Assertions]]
 * [[Step names]]
-* [[Scenarios with examples]]
+* [[Debugging Scenarios with examples]]
 * [[Background|Backgrounds]] and [[TearDown|TearDowns]] methods
 * [[Async steps]]
 * [[Object disposal]]
