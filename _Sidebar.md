@@ -18,7 +18,7 @@
   * [[Step filters]]
   * [[Changes in xBehave.net version 2.0]]
   * [[Changes since deriving from xBehave.net]]
-* [[Extending xBehave.net]]
+* [[Extending xWellBehaved.net]]
   * [[Defining a custom step method]]
   * [[Defining a custom syntax]]
 * [[FAQ]]
