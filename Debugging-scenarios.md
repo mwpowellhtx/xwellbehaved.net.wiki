@@ -6,21 +6,21 @@ However, it is important to recall that the test author defines step entry point
 
 A common mistake is to put a break point on an entire step statement like so:
 
-![image](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/4e6432d6-9af8-11e6-9b2d-26d768db8477.png)
+![Incorrectly placed breakpoint](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/1b2418ab-58cd-4f5c-a0a4-16bf6279a5dd;2.png)
 
 When you hit this break point, the values of `x` and `y` will be `0` because none of the steps have been executed yet, including the step you are attempting to debug:
 
-![image](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/ac477516-9b57-11e6-918a-07b14fa3c6ff.png)
+![Debugging an incorrectly placed breakpoint](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/3a5b0a83-b3da-4fbd-a4fc-9d02d88da425;3.png)
 
 ### The correct way to debug
 
 Put your break point on a statement in the _body_ of a step like so:
 
-![image](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/64fa1a56-9af8-11e6-9828-ef28168027f1.png)
+![Correctly placed breakpoint](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/fcdcea37-c307-4e5e-9ab5-39b9be45e474;2.png)
 
 When you hit this break point, the values of `x` and `y` will be `1` and `2` because the previous steps have been executed, and the step you are attempting to debug is being executed:
 
-![image](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/af353f92-9af8-11e6-8af7-e92a8581a008.png)
+![Debugging a correctly placed breakpoint](https://github.com/mwpowellhtx/xwellbehaved.net/blob/master/assets/wiki/images/040bceb2-8485-4738-9aad-44af9b941516;3.png)
 
 ### Source stepping
 
