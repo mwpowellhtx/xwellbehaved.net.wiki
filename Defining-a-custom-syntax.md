@@ -1,6 +1,6 @@
 Extending _xWellBehaved.net_ is very easy. It is itself an extension to _xUnit.net_ and has been built with extensibility in mind.
 
-For example, the default syntax in _xBehave.net_ is `[Scenario]` and `x()` but this is easy to change. You can inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept. You can [[define a custom method|defining a custom step method]]) to replace `x()`.
+For example, the default syntax in _xBehave.net_ is `[Scenario]` and `x()` but this is easy to change. You can inherit from the `[Scenario]` attribute to provide your own alternative language for the 'scenario' concept. You can [[define a custom method|defining a custom step method]]) to replace `.x(...)`.
 
 For instance, adding _[xSpec](https://github.com/xspec/xspec)_ style `[Spec]` and `.Do(...)`:
 
