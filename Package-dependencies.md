@@ -3,14 +3,13 @@ The package dependencies are as follows:
 ```
 Xwellbehaved
     │
-    ├ Xwellbehaved.Core
+    ├ xunit
+    │     ├ xunit.analyzers
+    │     ├ xunit.assert
     │     └ xunit.core
     │
-    └ xunit
-          ├ xunit.analyzers
-          ├ xunit.assert
-          ├ xunit.core
-          └ ...
+    └ Xwellbehaved.Core
+          └ xunit.extensibility.core
 ```
 
 ![xWellBehaved.net package dependencies](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/0f67f2a2-5e8c-4250-bbc2-9b3ce00fa69c.png)
