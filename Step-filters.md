@@ -32,8 +32,10 @@ public sealed class ContinueAfterThenAttribute : Attribute, IFilter<IStepDefinit
         foreach (var step in steps)
         {
             if (step.Text.StartsWith("Then ", StringComparison.OrdinalIgnoreCase))
+            //                        ^^^^^
             {
                 step.OnFailure(RemainingSteps.Run);
+                //             ^^^^^^^^^^^^^^^^^^
             }
 
             yield return step;
@@ -51,6 +53,7 @@ public class ScenarioWithContinueAfterThen
         "When something".x(() => { });
 
         "Then something".x(() => throw new InvalidOperationException());
+    //   ^^^^^                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         "And something".x(() => { });
 
