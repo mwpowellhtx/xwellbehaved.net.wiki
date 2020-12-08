@@ -7,7 +7,7 @@
   * [[Debugging scenarios]]
   * [[Assertions]]
   * [[Step names]]
-  * [[Scenarios with examples]]
+  * [[Scenarios with examples]] [[Debugging Scenarios with examples]]
   * [[Background|Backgrounds]] methods
   * [[TearDown|TearDowns]] methods
   * [[Async steps]]
