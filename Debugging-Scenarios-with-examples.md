@@ -1,4 +1,4 @@
-_xWEllBehaved.net_ allows the passing of example values for the parameters in a scenario method.
+_xWellBehaved.net_ allows the passing of example values for the parameters in a scenario method.
 
 This is equivalent to _[Cucumber Scenario Outlines](https://github.com/cucumber/cucumber/wiki/Scenario-Outlines)_ and works in a similar manner to _xUnit.net_ `[Theory]` attribute for data driven testing.
 
