@@ -8,7 +8,8 @@
   * [[Assertions]]
   * [[Step names]]
   * [[Scenarios with examples]]
-  * [[Backgrounds]]
+  * [[Background|Backgrounds]] methods
+  * [[TearDown|TearDowns]] methods
   * [[Async steps]]
   * [[Object disposal]]
   * [[Rollback]]
