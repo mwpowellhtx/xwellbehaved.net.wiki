@@ -98,7 +98,7 @@ public void Addition()
 
 ### Steps
 
-Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, _xWellBehaved.net_ does not distinguish between each type of step. It is up to you to organize them as you see fit. You do not have to use the _Given_, _When_, _Then_ language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you do not like the `x` method you can extend xBehave.net with your own methods (see [[Extending xBehave.net]]).
+Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, _xWellBehaved.net_ does not distinguish between each type of step. It is up to you to organize them as you see fit. You do not have to use the _Given_, _When_, _Then_ language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you do not like the `x` method you can extend _xWellBehaved.net_ with your own methods (see [[Extending xWellBehaved.net]]).
 
 **Warning**: Complexity is the name of the game, or, rather, managing that complexity. The key to writing good _xWellBehaved.net_ based unit test code is to recognize your step entry point as the launching point for any of your scenario test steps. What do we mean by that?
 
