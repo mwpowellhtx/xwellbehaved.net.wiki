@@ -8,7 +8,7 @@
 * [[Backgrounds]]
 * [[Async steps]]
 * [[Object disposal]]
-* [[Teardown]]
+* [[Rollback]]
 * [[Skipping steps and scenarios]]
 * [[Step metadata]]
 * [[Continuing on failure]]
