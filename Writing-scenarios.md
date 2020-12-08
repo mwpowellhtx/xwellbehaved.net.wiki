@@ -106,6 +106,21 @@ public void Addition()
 }
 ```
 
+Which is actually closer to being accurate when you write this:
+
+```CSharp
+    int x = default;
+//  ^^^     ^^^^^^^
+    int y = default;
+//  ^^^     ^^^^^^^
+    int expected = default;
+//  ^^^            ^^^^^^^
+    Calculator calculator = default;
+//  ^^^^^^^^^^              ^^^^^^^
+    int actual = default;
+//  ^^^          ^^^^^^^
+```
+
 ### Steps
 
 Lastly are the steps themselves. In this example, they are directly equivalent to [Cucumber steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then). Like Cucumber, _xWellBehaved.net_ does not distinguish between each type of step. It is up to you to organize them as you see fit. You do not have to use the _Given_, _When_, _Then_ language. The names of the steps themselves are free text and you can choose to use any convention you like (see [[Step names]]). If you do not like the `x` method you can extend _xWellBehaved.net_ with your own methods (see [[Extending xWellBehaved.net]]).
