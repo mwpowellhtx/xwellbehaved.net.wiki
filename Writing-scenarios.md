@@ -82,7 +82,7 @@ The `[Scenario]` attribute marks the method as a scenario and is the equivalent 
 
 ### Parameters
 
-The parameters of the scenario method are simply a convenient way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/_spec by example_ manner (see [[Scenarios with examples]]). If you do not want to declare your variables as parameters in this way, you can declare them within the scenario body instead.
+The parameters of the scenario method are simply a convenient way of declaring the variables which will be used within the scenario steps. The method will be invoked with default values passed for each parameter, i.e. `null` for reference types and zero values for value types. You can also supply example values for these parameters for executing scenarios in a data-driven/_spec by example_ manner (see [[Debugging Scenarios with examples]]). If you do not want to declare your variables as parameters in this way, you can declare them within the scenario body instead.
 
 ```CSharp
 [Scenario]
