@@ -96,6 +96,8 @@ public void Addition()
     //  ^
     var y = 0;
     //  ^
+    var expected = 0;
+    //  ^^^^^^^^
     Calculator calculator = null;
     //         ^^^^^^^^^^
     var actual = 0;
