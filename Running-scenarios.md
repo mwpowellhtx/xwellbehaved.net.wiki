@@ -16,7 +16,13 @@ As soon as one step fails, all remaining steps in the scenario are not executed 
 
 ### Output
 
-If the example shown in [[Quickstart]] is executed using xunit.console.exe, the HTML output is as follows:
+If the example shown in [[Quickstart]] is executed using `xunit.console.exe`, the HTML output is as follows:
+
+YMMV; all scenarios are committed to source and may be verified independently, [including output to show for it](https://github.com/mwpowellhtx/xwellbehaved.net/tree/master/assets/wiki/reports/Test.Xwellbehaved.Samples.dll.DebuggingScenarios.html). We ran the following command from the output directory:
+
+```
+dotnet ..\..\..\..\packages\xunit.runner.console\2.4.1\tools\netcoreapp2.0\xunit.console.dll Test.Xwellbehaved.Samples.dll -class "Xwellbehaved.DebuggingScenarios" -verbose -html Test.Xwellbehaved.Samples.dll.DebuggingScenarios.html
+```
 
 ![xUnit.net console output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/cd5262f9-9a99-4639-a11a-79b6b79278ba.png)
 
@@ -27,6 +33,12 @@ The name of each test command consists of the containing type name, scenario nam
 ### Failure
 
 If a step fails, you will see a message identifying that step and all subsequent steps will be skipped.
+
+YMMV; all scenarios are committed to source and may be verified independently, [including output to show for it](https://github.com/mwpowellhtx/xwellbehaved.net/tree/master/assets/wiki/reports/Test.Xwellbehaved.Samples.dll.IncorrectResult.html). We ran the following command from the output directory:
+
+```
+dotnet ..\..\..\..\packages\xunit.runner.console\2.4.1\tools\netcoreapp2.0\xunit.console.dll Test.Xwellbehaved.Samples.dll -class "Xwellbehaved.DebuggingScenariosIncorrectResult" -verbose -html Test.Xwellbehaved.Samples.dll.xunit.html
+```
 
 ![xUnit.net console output failure](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/c61fdde0-7e36-46df-ac1f-273c0d8d1754;2.png)
 
