@@ -20,6 +20,12 @@ public void Addition(int x, int y, int expectedAnswer, Calculator calculator, in
 }
 ```
 
+YMMV; all scenarios are committed to source and may be verified independently, [including output to show for it](https://github.com/mwpowellhtx/xwellbehaved.net/tree/master/assets/wiki/reports/Test.Xwellbehaved.Samples.dll.WithExamples.html). We ran the following command from the output directory:
+
+```
+dotnet ..\..\..\..\packages\xunit.runner.console\2.4.1\tools\netcoreapp2.0\xunit.console.dll Test.Xwellbehaved.Samples.dll -class "Xwellbehaved.DebuggingScenariosWithExamples" -verbose -html Test.Xwellbehaved.Samples.dll.WithExamples.html
+```
+
 Results in this output:
 
 ![xUnit.net console examples output](https://raw.githubusercontent.com/mwpowellhtx/xwellbehaved.net/master/assets/wiki/images/234ebb9d-df57-4935-a3ce-6ee193ba018b.png)
