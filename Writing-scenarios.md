@@ -35,10 +35,10 @@ namespace Widgets.Features
     // In order to build complicated widgets
     // As a widget builder
     // I want a calculator for performing basic arithmetic
-    public class CalculatorFeature
+    public class DebuggingScenarios
     {
         [Scenario]
-        public void Addition(int x, int y, Calculator calculator, int answer)
+        public void Addition(int x, int y, int expected, Calculator calculator, int actual)
         {
             // NOTE: This is a simple example. You provide a simple `Action`
             // to the framework, and the framework wires it up for you. All
@@ -49,17 +49,19 @@ namespace Widgets.Features
 
             "And the number 2".x(() => y = 2);
 
+            "And the expected 3".x(() => expected = 3);
+
             "And a calculator".x(() => calculator = new Calculator());
 
-            "When I add the numbers together".x(() => answer = calculator.Add(x, y));
+            "When I add the numbers together".x(() => actual = calculator.AssertNotNull().Add(x, y));
 
-            "Then the answer is 3".x(() => answer.Should().Be(3));
+            "Then the answer is 3".x(() => actual.AssertEqual(expected));
         }
     }
 }
 ```
 
-Let's examine this scenario bit by bit.
+Consider this scenario bit by bit.
 
 ### Feature Introduction
 
@@ -67,15 +69,17 @@ Let's examine this scenario bit by bit.
 // In order to build complicated widgets
 // As a widget builder
 // I want a calculator for performing basic arithmetic
-public class CalculatorFeature { ... }
+public class DebuggingScenarios { ... }
+//           ^^^^^^^^^^^^^^^^^^
 ```
 
 As in [Cucumber](https://github.com/cucumber/cucumber/wiki/Feature-Introduction), this is free text which is not parsed. Its purpose is to describe the feature to the reader. The name of the feature is the class name, which is the equivalent of the first line of a Cucumber feature introduction.
 
 ### Scenario Name
 ```CSharp
-[Scenario]
-public void Addition(int x, int y, Calculator calculator, int answer) { ... }
+    [Scenario]
+//  ^^^^^^^^^^
+    public void Addition(int x, int y, int expected, Calculator calculator, int actual) { ... }
 ```
 
 The `[Scenario]` attribute marks the method as a scenario and is the equivalent of the [xUnit.net](https://xunit.net) `[Fact]` and [NUnit](https://nunit.org) `[Test]` attributes. The name of the scenario is the method name.
@@ -89,9 +93,13 @@ The parameters of the scenario method are simply a convenient way of declaring t
 public void Addition()
 {
     var x = 0;
+    //  ^
     var y = 0;
+    //  ^
     Calculator calculator = null;
-    var answer = 0;
+    //         ^^^^^^^^^^
+    var actual = 0;
+    //  ^^^^^^
     ...
 }
 ```
@@ -104,13 +112,16 @@ Lastly are the steps themselves. In this example, they are directly equivalent t
 
 ```CSharp
 "This is your launching point, or, rather, the System.Action callback there in".x(() => { ... });
+//                                                                                ^^^^^^^^^^^^^
 ```
 
 All the usual language rules apply. So we could just as easily write something like the following.
 
 ```CSharp
 void OnAnotherLaunchingPoint() { ... }
+//   ^^^^^^^^^^^^^^^^^^^^^^^^^
 "Another launching point".x(OnAnotherLaunchingPoint);
+//                          ^^^^^^^^^^^^^^^^^^^^^^^
 ```
 
 Accessing code apart from these entry points is dangerous and you will probably sustain access violations or similar rude behavior from the run time environment upon execution.
