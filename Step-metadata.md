@@ -7,7 +7,9 @@ For example, you may want to interact with the file system isolate all your acti
 public void SomeScenario(string directory)
 {
     "Given a directory".x(context => Directory.CreateDirectory(directory = context.Step.Scenario.DisplayName))
+    //                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
         .Rollback(() => Directory.Delete(directory));
+    //                                   ^^^^^^^^^
 
     "When...".x(() => ...);
 
