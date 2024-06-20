@@ -1,8 +1,8 @@
 _xWellBehaved.net_ allows the passing of example values for the parameters in a scenario method.
 
-This is equivalent to _[Cucumber Scenario Outlines](https://github.com/cucumber/cucumber/wiki/Scenario-Outlines)_ and works in a similar manner to _xUnit.net_ `[Theory]` attribute for data driven testing.
+This is equivalent to [_Cucumber Scenario Outlines_](https://github.com/cucumber/cucumber/wiki/Scenario-Outlines) and works in a similar manner to _xUnit.net_ `[Theory]` attribute for data driven testing.
 
-```CSharp
+```csharp
 [Scenario
     , Example(1, 2, 3)
     , Example(2, 3, 5)]
@@ -22,7 +22,7 @@ public void Addition(int x, int y, int expected, int actual, Calculator calculat
 }
 ```
 
-YMMV; all scenarios are committed to source and may be verified independently, [including output to show for it](https://github.com/mwpowellhtx/xwellbehaved.net/tree/master/assets/wiki/reports/Test.Xwellbehaved.Samples.dll.WithExamples.html). We ran the following command from the output directory:
+YMMV; all scenarios are committed to source and may be verified independently, [_including output to show for it_](https://github.com/mwpowellhtx/xwellbehaved.net/tree/master/assets/wiki/reports/Test.Xwellbehaved.Samples.dll.WithExamples.html). We ran the following command from the output directory:
 
 ```
 dotnet ..\..\..\..\packages\xunit.runner.console\2.4.1\tools\netcoreapp2.0\xunit.console.dll Test.Xwellbehaved.Samples.dll -class "Xwellbehaved.DebuggingScenariosWithExamples" -verbose -html Test.Xwellbehaved.Samples.dll.WithExamples.html

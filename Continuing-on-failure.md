@@ -2,7 +2,7 @@ When any step in a scenario fails, the default behaviour of _xWellBehaved.net_ i
 
 For instance, let us imagine that our _calculator_ is some bizarre steampunk museum piece which tends to overheat. We may want to ensure that it does not overheat when adding two numbers together, but in the case it does, we are still interested in getting the right answer. If the calculator does overheat, the scenario will still fail, since the step that tests the temperature will fail, but the subsequent step which tests the answer will still be run so that we can still inspect the outcome of that assertion.
 
-```CSharp
+```csharp
 [Scenario]
 public void Addition(int x, int y, Calculator calculator, int answer)
 {

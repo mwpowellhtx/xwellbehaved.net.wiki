@@ -24,3 +24,4 @@
   * [[Defining a custom syntax]]
 * [[FAQ]]
 * [[Known Issues]]
+* [[Contributions]]
